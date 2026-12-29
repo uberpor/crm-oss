@@ -1,0 +1,12 @@
+{
+  "pruebas": {
+    "ref": "dtlorepwbbxogfilpyqr",
+    "sitio": "https://pruebas.crm-oss.pages.dev",
+    "rama": "pruebas"
+  },
+  "produccion": {
+    "ref": null,
+    "sitio": "https://crm-oss.pages.dev",
+    "rama": "main"
+  }
+}

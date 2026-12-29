@@ -1,0 +1,39 @@
+# Configuración de Supabase (GENERADO desde scripts/plantillas/config.toml).
+# A propósito es MÍNIMA: `supabase config push` solo cambia lo que está escrito aquí
+# y deja todo lo demás del proyecto como viene por defecto.
+# Uso: SITIO_URL=https://crm-oss.pages.dev npx supabase config push --remote=<ref>
+project_id = "crm-oss"
+
+[auth]
+enabled = true
+# Dirección del CRM (cambia entre pruebas y producción).
+site_url = "env(SITIO_URL)"
+additional_redirect_urls = ["http://localhost:5173", "http://localhost:4173"]
+jwt_expiry = 3600
+# Nadie se registra solo: las cuentas se crean con la invitación de Ajustes → Usuarios.
+enable_signup = false
+enable_anonymous_sign_ins = false
+minimum_password_length = 10
+
+# Las funciones web verifican la identidad por su cuenta
+# (clave del conector, firma de Calendly o sesión del usuario).
+[functions.mcp]
+verify_jwt = false
+
+[functions.calendly]
+verify_jwt = false
+
+[functions.admin-usuarios]
+verify_jwt = false
+
+[functions.reporte-dia]
+verify_jwt = false
+
+[functions.fathom]
+verify_jwt = false
+
+[functions.manychat]
+verify_jwt = false
+
+[functions.metricas]
+verify_jwt = false

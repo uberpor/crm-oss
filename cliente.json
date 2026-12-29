@@ -1,0 +1,93 @@
+{
+  "slug": "oss",
+  "marca": "OSS Consulting",
+  "descripcion": "CRM de ventas de OSS Consulting",
+  "zona_horaria": "America/Lima",
+  "hora_de": "Lima",
+  "idioma": "es-PE",
+  "moneda": "USD",
+  "simbolo": "US$",
+  "decimales": 2,
+  "monto_maximo": 1000000,
+  "pais": "Perú",
+  "telefono": {
+    "prefijo": "+51",
+    "celular_local": "^9[0-9]{8}$",
+    "ejemplo": "+51 987 654 321"
+  },
+  "color": "#34d399",
+  "fuente_principal": "instagram",
+  "etapas": {
+    "nuevo": "Nuevo",
+    "conversacion": "En conversación",
+    "agendado": "Agendado",
+    "llamada": "Tuvo llamada",
+    "cliente": "Cliente",
+    "perdido": "Perdido",
+    "no_califica": "No califica"
+  },
+  "roles": {
+    "dueno": {
+      "nombre": "Dueño",
+      "ve_plata": true,
+      "opera": true,
+      "cobra": true,
+      "administra": true
+    },
+    "director": {
+      "nombre": "Director de ventas",
+      "ve_plata": true,
+      "opera": true,
+      "cobra": true,
+      "administra": true
+    },
+    "sistemas": {
+      "nombre": "Director de sistemas",
+      "ve_plata": true,
+      "opera": true,
+      "cobra": false,
+      "administra": true
+    },
+    "closer": {
+      "nombre": "Closer",
+      "ve_plata": false,
+      "opera": true,
+      "cobra": false,
+      "administra": false
+    },
+    "setter": {
+      "nombre": "Setter",
+      "ve_plata": false,
+      "opera": true,
+      "cobra": false,
+      "administra": false
+    }
+  },
+  "medios": {
+    "transferencia": "Transferencia",
+    "tarjeta": "Tarjeta",
+    "otro": "Otro"
+  },
+  "interes": {
+    "etiqueta": "Qué le interesa",
+    "opciones": [
+      "Contenido",
+      "Ventas",
+      "Contenido y ventas"
+    ]
+  },
+  "servicios": [
+    "DWY: lo implementamos contigo",
+    "DFY: lo hacemos por ti"
+  ],
+  "modulos": [
+    "cierre_etapas"
+  ],
+  "objeciones": [
+    "Precio",
+    "Lo quiere pensar",
+    "Consultar con su socio o su pareja",
+    "No tiene tiempo ahora",
+    "Desconfianza"
+  ]
+}

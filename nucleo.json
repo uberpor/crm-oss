@@ -1,0 +1,312 @@
+{
+ "que": "Sello del núcleo común. Lo escribe la herramienta; no se edita a mano.",
+ "version": "661dbdfba8",
+ "plantilla": "e54a1e1",
+ "modulos": [
+  "cierre_etapas"
+ ],
+ "migraciones": [
+  {
+   "archivo": "20260101000000_cliente.sql",
+   "de": "cliente"
+  },
+  {
+   "archivo": "20260101000100_esquema.sql",
+   "de": "nucleo",
+   "origen": "20260101000100_esquema.sql",
+   "huella": "779a6ff5800b54954a14e3beca32d07d"
+  },
+  {
+   "archivo": "20260101000200_funciones.sql",
+   "de": "nucleo",
+   "origen": "20260101000200_funciones.sql",
+   "huella": "117bbe99a1cf280dd5c077e7741e0fa5"
+  },
+  {
+   "archivo": "20260101000300_permisos.sql",
+   "de": "nucleo",
+   "origen": "20260101000300_permisos.sql",
+   "huella": "25002f6e51194652003b919745138f7e"
+  },
+  {
+   "archivo": "20260101000400_calendly.sql",
+   "de": "nucleo",
+   "origen": "20260101000400_calendly.sql",
+   "huella": "ae955e4d74ed3dc0841a05dd912ae1bf"
+  },
+  {
+   "archivo": "20260101000500_respaldo.sql",
+   "de": "nucleo",
+   "origen": "20260101000500_respaldo.sql",
+   "huella": "d2a60d01bd630154b2b4a28f44796b8c"
+  },
+  {
+   "archivo": "20260101000600_seguimientos_post_call.sql",
+   "de": "nucleo",
+   "origen": "20260101000600_seguimientos_post_call.sql",
+   "huella": "77c6911da5576426d2edb3c25c0c3276"
+  },
+  {
+   "archivo": "20260101000700_auditor_llamadas.sql",
+   "de": "nucleo",
+   "origen": "20260101000700_auditor_llamadas.sql",
+   "huella": "d321502ceea0277a5e7d22f424567b54"
+  },
+  {
+   "archivo": "20260101000800_eod_setter.sql",
+   "de": "nucleo",
+   "origen": "20260101000800_eod_setter.sql",
+   "huella": "17daea522bc0a0fad67d20c72109a9dc"
+  },
+  {
+   "archivo": "20260101000900_atribucion_scoring.sql",
+   "de": "nucleo",
+   "origen": "20260101000900_atribucion_scoring.sql",
+   "huella": "c4f36369098229e18a53b52f5b5985b0"
+  },
+  {
+   "archivo": "20260101001300_respaldo_solo_lectura.sql",
+   "de": "nucleo",
+   "origen": "20260101001300_respaldo_solo_lectura.sql",
+   "huella": "94429f6c82577ce1d8ef7cc978ac0443"
+  },
+  {
+   "archivo": "20261219000100_fathom.sql",
+   "de": "nucleo",
+   "origen": "20261219000100_fathom.sql",
+   "huella": "df9d22f0336ea0da8ca9dd6b26791638"
+  },
+  {
+   "archivo": "20261221000100_zona_lead.sql",
+   "de": "nucleo",
+   "origen": "20261221000100_zona_lead.sql",
+   "huella": "da639b39202bd291c71d8c2f29d70a34"
+  },
+  {
+   "archivo": "20261224000050_eod_conversaciones.sql",
+   "de": "nucleo",
+   "origen": "20261224000050_eod_conversaciones.sql",
+   "huella": "d51c3dff3c97043b2eb8420ba596cd62"
+  },
+  {
+   "archivo": "20261224000100_metricas_marketing.sql",
+   "de": "nucleo",
+   "origen": "20261224000100_metricas_marketing.sql",
+   "huella": "e96c403ad23053cedc35d05740f86041"
+  },
+  {
+   "archivo": "20261224000200_cierre_sin_closer.sql",
+   "de": "nucleo",
+   "origen": "20261224000200_cierre_sin_closer.sql",
+   "huella": "2475edf11bdcf632cec252b69fa4e176"
+  },
+  {
+   "archivo": "20261224000300_metricas_diarias.sql",
+   "de": "nucleo",
+   "origen": "20261224000300_metricas_diarias.sql",
+   "huella": "f06d49c836b7dcad7559d99a2f8842da"
+  },
+  {
+   "archivo": "20261224000400_revision_antes_del_real.sql",
+   "de": "nucleo",
+   "origen": "20261224000400_revision_antes_del_real.sql",
+   "huella": "a62aad27aaebd9bb62fe1dc8161930b7"
+  },
+  {
+   "archivo": "20261224001000_nucleo_ganchos.sql",
+   "de": "nucleo",
+   "origen": "20261224001000_nucleo_ganchos.sql",
+   "huella": "089cac9fa1b388c78f86828f73744068"
+  },
+  {
+   "archivo": "20261224001010_modulo_cierre_etapas.sql",
+   "de": "modulo cierre_etapas",
+   "origen": "20261224001010_modulo_cierre_etapas.sql",
+   "huella": "9fee5b8ff2c72bdd3d77facaf316471b"
+  },
+  {
+   "archivo": "20261224001100_nucleo_usa_ganchos.sql",
+   "de": "nucleo",
+   "origen": "20261224001100_nucleo_usa_ganchos.sql",
+   "huella": "9ae535beb2e6ad31ab6122a77dee29f1"
+  },
+  {
+   "archivo": "20261224001200_nucleo_ataque.sql",
+   "de": "nucleo",
+   "origen": "20261224001200_nucleo_ataque.sql",
+   "huella": "93106377343651964a7ea133097a61e1"
+  },
+  {
+   "archivo": "20261224001300_nucleo_resultado.sql",
+   "de": "nucleo",
+   "origen": "20261224001300_nucleo_resultado.sql",
+   "huella": "eb185e57e284a832a83d80c3f22482e1"
+  },
+  {
+   "archivo": "20261224001400_nucleo_prefijo_pais.sql",
+   "de": "nucleo",
+   "origen": "20261224001400_nucleo_prefijo_pais.sql",
+   "huella": "174a511d21e078deda69740643b73379"
+  },
+  {
+   "archivo": "20261224001500_nucleo_rendimiento.sql",
+   "de": "nucleo",
+   "origen": "20261224001500_nucleo_rendimiento.sql",
+   "huella": "5f7c2cdf2df262ebddbf265b20ca59ad"
+  },
+  {
+   "archivo": "20261224001600_modulo_cierre_etapas_conteo.sql",
+   "de": "modulo cierre_etapas",
+   "origen": "20261224001600_modulo_cierre_etapas_conteo.sql",
+   "huella": "f1fd15bd943c00705e6d253a3871dd50"
+  }
+ ],
+ "archivos": {
+  ".claude/settings.json": "eea81b74f53286447feda64e7ab989e0",
+  ".gitattributes": "0e068bd5330777426858b487fadb1e28",
+  ".gitignore": "28eb5925e3561124e837e3092f21ed37",
+  "package-lock.json": "ef9160490cbaf92cfd28af74b61f8242",
+  "package.json": "44e7247245fee20999320235d1629868",
+  "scripts/aplicar-cliente.mjs": "b02fabeebf9aa337eae7ce5284ecea57",
+  "scripts/capturas.mjs": "3f68316c427135fec69671cc951f1b22",
+  "scripts/conectar-calendly.mjs": "73d206ceb074ec40c3baf21b9f0dbdb8",
+  "scripts/conectar-discord.mjs": "be291abd3184e75f5dfbce660f5fa150",
+  "scripts/conectar-fathom.mjs": "1a094f0748cb35c6f38e3816f3b9cac6",
+  "scripts/conectar-metricas.mjs": "47de59c537516ba414e7a290c2a16fa9",
+  "scripts/crear-usuario.mjs": "6a79946f89c6fa30cd961f2d89d8a32a",
+  "scripts/demo.mjs": "9390e75ab816997bf9287ac510de2a15",
+  "scripts/e2e-pruebas.mjs": "a516b24b20fb035323a6a53822bd5345",
+  "scripts/herramientas.mjs": "14a3dc5880104532b1eeeb326d65bfd1",
+  "scripts/local/datos-demo.mjs": "4f378736c2a9e4a8e6e0aa3574202b2f",
+  "scripts/local/postgrest.mjs": "bf5212d5915f6a55a9e64efa61e860bf",
+  "scripts/local/servidor.mjs": "94512cfe7526a4138d31483f07cfc196",
+  "scripts/nucleo.mjs": "7a881a26bed3a13365a6064a95cbd4ce",
+  "scripts/plantillas/CLAUDE.md": "792f2d87db6e5be1e7d28b5a0b5c2852",
+  "scripts/plantillas/README.md": "2bcaebb10c73c0457471b7dd1edce8b3",
+  "scripts/plantillas/conectar-crm.txt": "e8ca3cad4f5f28276267ecf2aaf59171",
+  "scripts/plantillas/conectar-mac.txt": "4c2239a9cadee25378eda7d567a125e0",
+  "scripts/plantillas/conectar-windows.txt": "887eea57d3edd8ad4a57bc917d20bc05",
+  "scripts/plantillas/config.toml": "10f1ca3050c4af42b44f3c146631b02d",
+  "scripts/plantillas/icono.svg": "4e19e1a211178bbf6ae3aa63cbb38a03",
+  "scripts/publicar.mjs": "6d6cc96c066fca7bdebbbb3b035c400b",
+  "scripts/respaldo.mjs": "fe4123faaa859ba912658fa2898dc5e3",
+  "scripts/restaurar.mjs": "5aa53ff2df0c263738a14571cc03d8e5",
+  "scripts/sembrar-pruebas.mjs": "d0dc0e82adc614b765a11cd6dec4c55a",
+  "scripts/supabase.mjs": "f4db02bfcf977120136144a58d846801",
+  "scripts/terminal.mjs": "c914a96e6b74cf2467d17e728bdb065f",
+  "supabase/.gitignore": "507699eb91144818edf61d3a079212ca",
+  "supabase/functions/_shared/entrada.ts": "47617726b228ec9f5443257dd885f9d6",
+  "supabase/functions/_shared/zona.ts": "a64ac9a6034b37d256bba4660cc6e2d4",
+  "supabase/functions/admin-usuarios/core.ts": "bad631b8e54c7e413ab6383fe6dbba98",
+  "supabase/functions/admin-usuarios/index.ts": "d9eed2b1c6a43a0fea9193028f335c7e",
+  "supabase/functions/calendly/core.ts": "65be83e5377c5e1362eaa0cd187cf314",
+  "supabase/functions/calendly/discord.ts": "438644bf6ecc7c1b36ea5df505be2125",
+  "supabase/functions/calendly/firma.ts": "544b7dbbf6000b82056024330686672d",
+  "supabase/functions/calendly/index.ts": "6dbf2c5b835577c3708401828f4e93ec",
+  "supabase/functions/calendly/puntaje.ts": "98cd0bf6512922756414a82d5605b144",
+  "supabase/functions/fathom/core.ts": "e84247276fb3eb5c73894accdad41bad",
+  "supabase/functions/fathom/firma.ts": "725bc132e1c34930de313c68f283bf0a",
+  "supabase/functions/fathom/index.ts": "e55a53c7b0fa19fbfc7d22d3d4eff50e",
+  "supabase/functions/manychat/core.ts": "d9e006f4ce79b68d1693265c06f8fa73",
+  "supabase/functions/manychat/index.ts": "e4f6ddd833c4c1c1e354482cb012aeb6",
+  "supabase/functions/mcp/core.ts": "f6b41f6b0721999a57eeadac1947c5ee",
+  "supabase/functions/mcp/deno.json": "80ca0517735626c88e402c7c9c1d4e28",
+  "supabase/functions/mcp/index.ts": "67c133651849c03f8296a44285a6c7b0",
+  "supabase/functions/metricas/core.ts": "fe997b903e2db3abca1f8841ab7a57d4",
+  "supabase/functions/metricas/index.ts": "b524761780d2df143811342ba47f8876",
+  "supabase/functions/metricas/proveedores.ts": "58b1b7e80f541a9d3b339805eeac440f",
+  "supabase/functions/reporte-dia/core.ts": "3910209b8a6aba75bbdfbc901a8b005c",
+  "supabase/functions/reporte-dia/index.ts": "bf7364f256e944b7393e39556d49c56d",
+  "tests/db/01_contactos.test.js": "8657747ffef2ada6f2bf214cda591257",
+  "tests/db/02_llamadas.test.js": "faed3653f69099dcefa334c1db71f93a",
+  "tests/db/03_ventas_caja.test.js": "f17adc21ff08fb5fbe7be3fb4d472fdf",
+  "tests/db/04_permisos.test.js": "3686d852399bb84153e33221f31fbd93",
+  "tests/db/05_cierre_embudo.test.js": "8357ab1771756c0c4b5eec0b0f969e0e",
+  "tests/db/06_conector_calendly.test.js": "b740f181046ad272aae923c647a82f50",
+  "tests/db/07_ajustes.test.js": "c0cea0e016a3f6078445c3e708a010ff",
+  "tests/db/08_roles.test.js": "09efe66d72153e1e8b6938c08b8ff7eb",
+  "tests/db/09_respaldo.test.js": "3d400e5ae40652c5dc7fae6f0ac55c5d",
+  "tests/db/10_seguimientos_post_call.test.js": "e947db6db92c22548fa572f9bf411740",
+  "tests/db/11_auditor_llamadas.test.js": "d9458cd14603fac33dd3ebc60da9140a",
+  "tests/db/12_atribucion_scoring.test.js": "44edf289a26e1cf71ef8fe474fe19222",
+  "tests/db/14_fathom.test.js": "042da9eee0bc0397760d1c6f469fd2e5",
+  "tests/db/15_marketing.test.js": "336332f785ce10769f0259990ebb1c38",
+  "tests/db/16_metricas_diarias.test.js": "ede69766892f5213f1c132b6974ae523",
+  "tests/db/17_revision_real.test.js": "e9fb70d11d2ae02ac52a93dc198eb820",
+  "tests/db/18_nucleo.test.js": "eba16fc9b4c42803a6be37789b84a409",
+  "tests/db/19_ataque.test.js": "2552daea4112f8b83c95106c09605131",
+  "tests/db/20_decisiones.test.js": "8dfbbabe444bce0ed9c4129bdfa1701a",
+  "tests/db/21_comision_en_cero.test.js": "0edbabbba5817343ff4ee37cfad4ddb2",
+  "tests/db/22_resultado.test.js": "ff7cc669969dca9cc52682a92ef49bfc",
+  "tests/db/23_prefijo_pais.test.js": "dab6ac4bd61142724fe6a799c2170056",
+  "tests/db/24_rendimiento.test.js": "6ada4d458cbcc17e0d320e66cb742ffe",
+  "tests/db/ayuda.js": "9ccb841d969ae5fc05d53ba81f5336d3",
+  "tests/db/shim-supabase.sql": "70131dde5ea665cd9ae679f62be1f673",
+  "tests/e2e/archivos/comprobante.png": "c923f4ee15ca96cb24ef990d971c6409",
+  "tests/e2e/ayuda.ts": "ed4426c3861267df803cb6399b20d5d4",
+  "tests/e2e/celular.spec.ts": "e1cc1f437368419979b4b1aaf8ec76b3",
+  "tests/e2e/flujos.spec.ts": "ab6ba98922005b243f803429998ee21d",
+  "tests/e2e/marketing.spec.ts": "f7f17381e8e44e02c8198aa6d9279ebe",
+  "tests/e2e/modulos.spec.ts": "dab399d45b19cfe4903d2575f48f209a",
+  "tests/e2e/playwright.config.ts": "cf955278049a8689e6ffda72ef103971",
+  "tests/local/cliente.test.js": "fb92d6a7d1247c308fd2534ad96bc12d",
+  "tests/local/conectar-calendly.test.js": "7ef8107ae10421e8372ebb9c9ef49b65",
+  "tests/local/conectar-discord.test.js": "bb09b4c79461c8c62303568153f60fea",
+  "tests/local/conectar-fathom.test.js": "9314c02a006b7d1c25bf8eb06be2f435",
+  "tests/local/conectar-metricas.test.js": "f99bebf726a4de5d5b26b6b9ef46eea3",
+  "tests/local/funciones.test.js": "539a9c495f8731fe1e3c11021a005a10",
+  "tests/local/herramientas.test.js": "2240e6d5c584e3266e424033b84005c8",
+  "tests/local/nucleo.test.js": "43ec814491106e60909cec2d8335f8ae",
+  "tests/local/respaldo-scripts.test.js": "6dff33dd8e84ae0edcd01b65d5685505",
+  "tests/local/supabase-filas.test.js": "b8456074bd37f8d44d7fb914838c9b2d",
+  "tests/mcp/avisos-raros.test.js": "edd132a60b4d7e2ba2612e9523c410ec",
+  "tests/mcp/calendly-discord.test.js": "400b88d2768a888bd4a2a481fa7de8a7",
+  "tests/mcp/calendly-firma.test.js": "4fbd4d55f7d3531d30c0a1c666987f07",
+  "tests/mcp/fathom.test.js": "31657ac12ccda015bdf5ba36db548691",
+  "tests/mcp/manychat.test.js": "fd9a815813c2715b2b3add28e44ea28d",
+  "tests/mcp/mcp.test.js": "6e5c4ad2cadbc08d9ce4a7954a198e22",
+  "tests/mcp/metricas.test.js": "4116af3ea2b8ef4dac98b29093cf0b38",
+  "tests/mcp/reporte-dia.test.js": "7911aa4d2227d4c1d28ab1fc0ad06b90",
+  "tests/modulos/cierre_etapas.test.js": "2af20e923b96c866dfd35ef6ab9414a0",
+  "tests/web/dia.test.js": "ee64f3fe5eb03ab18318abf1896e7fd2",
+  "tests/web/embudo.test.js": "abf2c7007e711b72a0f2f34343d019ef",
+  "tests/web/formato.test.js": "13c463a7326b11b51e3c9a4cfebf7e85",
+  "tests/web/leads.test.js": "dce30110c244364201a343a37f42163b",
+  "tests/web/marketing.test.js": "b31098c02e4acd4737d798be6d57e91a",
+  "tests/web/resultado.test.js": "1aefee33c03227861ef30c100185b6d1",
+  "tests/web/setting.test.js": "a5c1502381b5c013d6c6fd937d14a4d0",
+  "tests/web/zona.test.js": "404e4a8aec989228ae216cd4062114e3",
+  "web/index.html": "bda60eb53dc034bb7cc455e29b74bb23",
+  "web/public/_headers": "3f127f4fdef5e1a6057579bb45d9cfc3",
+  "web/src/App.tsx": "a0c7f287dcd87d29249c82b476b19f61",
+  "web/src/cierre.ts": "5293e7156a15ed016ee30bd38ae8718e",
+  "web/src/dia.ts": "adee9984ab40323bdf162f6d17d6bbe4",
+  "web/src/embudo.ts": "bfa4df0e898be6163304401c3046a9f5",
+  "web/src/estilos.css": "c77b31f3f2bc296ee64effb5a3341688",
+  "web/src/formato.ts": "bb09b5e597994163e51f8b6bdf8177ff",
+  "web/src/leads.ts": "7d9b3c4bf71d5c2bd667f2dc0f31bfa1",
+  "web/src/lib.ts": "f14f336aaee596269c5d127d1cbf38af",
+  "web/src/main.tsx": "abd79b9317580a3bf8fdc90e6c815712",
+  "web/src/marketing.ts": "5c67bd55702ea3d45608d6a9ad9911ba",
+  "web/src/modales.tsx": "bcce007ddce416cafaf15aae4852c48b",
+  "web/src/paginas/Ajustes.tsx": "4a7da1373f862409163079913e321333",
+  "web/src/paginas/Auditor.tsx": "0bbed5e028c30a8a220f07ecdf42f187",
+  "web/src/paginas/Caja.tsx": "401af355289129ec9e8436fe3fb945c4",
+  "web/src/paginas/CierreDia.tsx": "58e915c1cc046b68ff8549587d4bb3a4",
+  "web/src/paginas/Contacto.tsx": "90c7039d7c62957db3ee92ce55eafa3a",
+  "web/src/paginas/Llamadas.tsx": "78d5f0e31c463e3260393593791769d9",
+  "web/src/paginas/Marketing.tsx": "ac8a2324f58686ee7ddafb595278eaf0",
+  "web/src/paginas/Panel.tsx": "76d754c3a1d6e700213eb932d56c7c0d",
+  "web/src/paginas/Seguimientos.tsx": "7555d265d4318c3e5c7036e56db6cbf4",
+  "web/src/paginas/Setting.tsx": "0b8e9a2a0aa506ce4af263fc44ee5c7b",
+  "web/src/paginas/Venta.tsx": "5eea27a5078e89ae9eec2bcec78226e8",
+  "web/src/paginas/Ventas.tsx": "ec1da77f634277d1fbf518922bad2dc2",
+  "web/src/ranuras.ts": "e8354db49f31c76b3f5771f1bfaac92a",
+  "web/src/resultado.ts": "6cd65dd375a3aba3e53c3d3d9a981655",
+  "web/src/setting.ts": "44f3da8af75ccb7f77249b995a3dab32",
+  "web/src/ui.tsx": "2e02ff8484eaae04be264f18a561dc05",
+  "web/src/zona.ts": "a64ac9a6034b37d256bba4660cc6e2d4",
+  "web/tsconfig.json": "5bb78a69fb679f27c44e217b58eec5d7",
+  "web/vite.config.ts": "fb9b429994a352c73b8eeadb0a7ffd23"
+ }
+}

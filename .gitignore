@@ -1,0 +1,14 @@
+node_modules/
+dist/
+dist-*/
+.DS_Store
+# Claves, datos personales y respaldos: nunca al repositorio
+.env
+.env.*
+.mcp.json
+respaldos/
+test-results/
+test-results-ok.json
+playwright-report/
+supabase/.temp/
+supabase/.branches/
