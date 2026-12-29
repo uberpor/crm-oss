@@ -1,7 +1,7 @@
 {
  "que": "Sello del núcleo común. Lo escribe la herramienta; no se edita a mano.",
- "version": "661dbdfba8",
- "plantilla": "e54a1e1",
+ "version": "ed093d2afb",
+ "plantilla": "f48190b",
  "modulos": [
   "cierre_etapas"
  ],
@@ -250,12 +250,12 @@
   "tests/e2e/modulos.spec.ts": "dab399d45b19cfe4903d2575f48f209a",
   "tests/e2e/playwright.config.ts": "cf955278049a8689e6ffda72ef103971",
   "tests/local/cliente.test.js": "fb92d6a7d1247c308fd2534ad96bc12d",
-  "tests/local/conectar-calendly.test.js": "7ef8107ae10421e8372ebb9c9ef49b65",
-  "tests/local/conectar-discord.test.js": "bb09b4c79461c8c62303568153f60fea",
-  "tests/local/conectar-fathom.test.js": "9314c02a006b7d1c25bf8eb06be2f435",
-  "tests/local/conectar-metricas.test.js": "f99bebf726a4de5d5b26b6b9ef46eea3",
+  "tests/local/conectar-calendly.test.js": "5e8e929cabe8557e5a58f874517529e8",
+  "tests/local/conectar-discord.test.js": "e8181b78ad7b4fb2ec47fc6d48aa93c7",
+  "tests/local/conectar-fathom.test.js": "728a703f5af3e70298881a71684304a5",
+  "tests/local/conectar-metricas.test.js": "914586d0528f5ef98d0cffb301075514",
   "tests/local/funciones.test.js": "539a9c495f8731fe1e3c11021a005a10",
-  "tests/local/herramientas.test.js": "2240e6d5c584e3266e424033b84005c8",
+  "tests/local/herramientas.test.js": "5a37c45766174f45ace319629b04ee4a",
   "tests/local/nucleo.test.js": "43ec814491106e60909cec2d8335f8ae",
   "tests/local/respaldo-scripts.test.js": "6dff33dd8e84ae0edcd01b65d5685505",
   "tests/local/supabase-filas.test.js": "b8456074bd37f8d44d7fb914838c9b2d",

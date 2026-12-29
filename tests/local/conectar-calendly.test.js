@@ -6,7 +6,7 @@ import { spawnSync } from 'node:child_process';
 import { cpSync, existsSync, mkdirSync, mkdtempSync, readdirSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { dirname, join } from 'node:path';
-import { fileURLToPath } from 'node:url';
+import { fileURLToPath, pathToFileURL } from 'node:url';
 
 const raiz = join(dirname(fileURLToPath(import.meta.url)), '..', '..');
 const TOKEN = 'tok_de_prueba_1234567890abcdefghij';
@@ -43,7 +43,7 @@ if (a.startsWith('projects list')) {
   // Red simulada: Calendly y la función del CRM
   writeFileSync(join(caja, 'red.mjs'), `
 import { appendFileSync, readFileSync, writeFileSync } from 'node:fs';
-import { revisarFirma } from ${JSON.stringify(join(raiz, 'supabase', 'functions', 'calendly', 'firma.ts'))};
+import { revisarFirma } from ${JSON.stringify(pathToFileURL(join(raiz, 'supabase', 'functions', 'calendly', 'firma.ts')).href)};
 const aqui = (f) => new URL(f, import.meta.url);
 const anotar = (x) => appendFileSync(aqui('registro.txt'), x + '\\n');
 const org = 'https://api.calendly.com/organizations/ORG1';
@@ -95,7 +95,7 @@ beforeEach(() => {
 
 const temporales = () => readdirSync(join(caja, 'tmp')).filter((f) => f.startsWith('crm-secreto-'));
 function correr(entorno, entrada = '', env = {}) {
-  const r = spawnSync(process.execPath, ['--import', join(caja, 'red.mjs'), join(caja, 'scripts', 'conectar-calendly.mjs'), entorno], {
+  const r = spawnSync(process.execPath, ['--import', pathToFileURL(join(caja, 'red.mjs')).href, join(caja, 'scripts', 'conectar-calendly.mjs'), entorno], {
     cwd: caja, encoding: 'utf8', input: entrada,
     env: { ...process.env, TMPDIR: join(caja, 'tmp'), TEMP: join(caja, 'tmp'), TMP: join(caja, 'tmp'), npm_config_offline: 'true', ENTRADA_SIN_TERMINAL: '1', CALENDLY_ESPERA_MS: '10', ...env },
   });

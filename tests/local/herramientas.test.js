@@ -25,3 +25,13 @@ test('las herramientas arrancan sin npx y si faltan lo dicen', () => {
   assert.match(herramienta('vite', ['--version'], { encoding: 'utf8', env: { ...process.env, PATH: '', Path: '' } }), /vite/);
   assert.throws(() => rutaHerramienta('no-existe'), /npm ci/);
 });
+
+test('las pruebas no cargan un módulo con una ruta suelta: en Windows «C:\\…» no es una dirección válida para Node', () => {
+  for (const carpeta of ['db', 'local', 'mcp', 'web', 'modulos'].filter((c) => existsSync(join(raiz, 'tests', c)))) {
+    for (const f of readdirSync(join(raiz, 'tests', carpeta)).filter((x) => x.endsWith('.test.js') && x !== 'herramientas.test.js')) {
+      const codigo = readFileSync(join(raiz, 'tests', carpeta, f), 'utf8');
+      for (const [, valor] of codigo.matchAll(/'--import',\s*([^\s,]+)/g)) assert.match(valor, /^pathToFileURL\(/, `${carpeta}/${f}: --import`);
+      for (const [, valor] of codigo.matchAll(/\bfrom \$\{JSON\.stringify\(([^\s,]+)/g)) assert.match(valor, /^pathToFileURL\(/, `${carpeta}/${f}: import`);
+    }
+  }
+});

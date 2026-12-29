@@ -5,7 +5,7 @@ import { spawnSync } from 'node:child_process';
 import { cpSync, existsSync, mkdirSync, mkdtempSync, readdirSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { dirname, join } from 'node:path';
-import { fileURLToPath } from 'node:url';
+import { fileURLToPath, pathToFileURL } from 'node:url';
 
 const raiz = join(dirname(fileURLToPath(import.meta.url)), '..', '..');
 const CLAVE = 'IGAA_permiso_inventado_para_las_pruebas_1234567890';
@@ -34,8 +34,8 @@ after(() => rmSync(caja, { recursive: true, force: true }));
 beforeEach(() => rmSync(join(caja, 'registro.txt'), { force: true }));
 function correr(args, entrada = '', { activo = true } = {}) {
   writeFileSync(join(caja, 'cliente.json'), JSON.stringify({ marca: 'Demo', marketing: { activo } }));
-  const r = spawnSync(process.execPath, ['--import', join(caja, 'red.mjs'), join(caja, 'scripts', 'conectar-metricas.mjs'), ...args], {
-    cwd: caja, encoding: 'utf8', input: entrada, env: { ...process.env, TMPDIR: join(caja, 'tmp'), npm_config_offline: 'true', ENTRADA_SIN_TERMINAL: '1' } });
+  const r = spawnSync(process.execPath, ['--import', pathToFileURL(join(caja, 'red.mjs')).href, join(caja, 'scripts', 'conectar-metricas.mjs'), ...args], {
+    cwd: caja, encoding: 'utf8', input: entrada, env: { ...process.env, TMPDIR: join(caja, 'tmp'), TEMP: join(caja, 'tmp'), TMP: join(caja, 'tmp'), npm_config_offline: 'true', ENTRADA_SIN_TERMINAL: '1' } });
   const salida = r.stdout + r.stderr;
   assert.ok(!salida.includes(CLAVE), 'nunca muestra el permiso');
   assert.deepEqual(readdirSync(join(caja, 'tmp')).filter((f) => f.startsWith('crm-secreto-')), []);

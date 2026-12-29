@@ -5,7 +5,7 @@ import { spawnSync } from 'node:child_process';
 import { cpSync, existsSync, mkdirSync, mkdtempSync, readdirSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { dirname, join } from 'node:path';
-import { fileURLToPath } from 'node:url';
+import { fileURLToPath, pathToFileURL } from 'node:url';
 
 const raiz = join(dirname(fileURLToPath(import.meta.url)), '..', '..');
 const CLAVE = 'clave_de_api_inventada_1234567890';
@@ -35,7 +35,7 @@ else { console.error('no simulado: ' + a); process.exit(1); }
 `);
   writeFileSync(join(caja, 'red.mjs'), `
 import { appendFileSync, readFileSync, writeFileSync } from 'node:fs';
-import { revisarFirma } from ${JSON.stringify(join(raiz, 'supabase', 'functions', 'fathom', 'firma.ts'))};
+import { revisarFirma } from ${JSON.stringify(pathToFileURL(join(raiz, 'supabase', 'functions', 'fathom', 'firma.ts')).href)};
 const aqui = (f) => new URL(f, import.meta.url); const env = process.env;
 globalThis.fetch = async (url, init = {}) => {
   const m = init.method ?? 'GET';
@@ -65,7 +65,7 @@ beforeEach(() => {
 });
 const leer = (f) => (existsSync(join(caja, f)) ? readFileSync(join(caja, f), 'utf8') : '');
 function correr(entorno, entrada = '', env = {}) {
-  const r = spawnSync(process.execPath, ['--import', join(caja, 'red.mjs'), join(caja, 'scripts', 'conectar-fathom.mjs'), entorno], {
+  const r = spawnSync(process.execPath, ['--import', pathToFileURL(join(caja, 'red.mjs')).href, join(caja, 'scripts', 'conectar-fathom.mjs'), entorno], {
     cwd: caja, encoding: 'utf8', input: entrada, env: { ...process.env, TMPDIR: join(caja, 'tmp'), TEMP: join(caja, 'tmp'), TMP: join(caja, 'tmp'), npm_config_offline: 'true', ENTRADA_SIN_TERMINAL: '1', FATHOM_ESPERA_MS: '10', ...env } });
   const salida = r.stdout + r.stderr;
   assert.ok(!salida.includes(CLAVE) && !salida.includes(FIRMA), 'nunca muestra una clave');

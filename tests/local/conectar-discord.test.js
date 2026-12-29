@@ -5,7 +5,7 @@ import { spawnSync } from 'node:child_process';
 import { chmodSync, cpSync, existsSync, mkdirSync, mkdtempSync, readdirSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { delimiter, dirname, join } from 'node:path';
-import { fileURLToPath } from 'node:url';
+import { fileURLToPath, pathToFileURL } from 'node:url';
 
 const raiz = join(dirname(fileURLToPath(import.meta.url)), '..', '..');
 const CLAVE = 'clave_inventada-1234567890';
@@ -37,7 +37,7 @@ after(() => rmSync(caja, { recursive: true, force: true }));
 beforeEach(() => { rmSync(en('secreto.txt'), { force: true }); writeFileSync(en('portapapeles'), URL_WEBHOOK); });
 
 function correr(args, env = {}) {
-  const r = spawnSync(process.execPath, ['--import', en('red.mjs'), en('scripts', 'conectar-discord.mjs'), ...args], {
+  const r = spawnSync(process.execPath, ['--import', pathToFileURL(en('red.mjs')).href, en('scripts', 'conectar-discord.mjs'), ...args], {
     cwd: caja, encoding: 'utf8',
     env: { ...process.env, PATH: en('bin') + delimiter + process.env.PATH, TMPDIR: en('tmp'), npm_config_offline: 'true', DISCORD_ESPERA_MS: '10', ...env },
   });
